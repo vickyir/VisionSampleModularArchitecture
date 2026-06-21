@@ -1,0 +1,618 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		CCDCA5AC2FE86DB100BC8531 /* RealityKitContent in Frameworks */ = {isa = PBXBuildFile; productRef = CCDCA5AB2FE86DB100BC8531 /* RealityKitContent */; };
+		CCDCA5C92FE86E7700BC8531 /* DesignSystem in Frameworks */ = {isa = PBXBuildFile; productRef = CCDCA5C82FE86E7700BC8531 /* DesignSystem */; };
+		CCDCA5CC2FE86EBD00BC8531 /* CoreNavigation in Frameworks */ = {isa = PBXBuildFile; productRef = CCDCA5CB2FE86EBD00BC8531 /* CoreNavigation */; };
+		CCDCA5CF2FE86ED900BC8531 /* ECSKit in Frameworks */ = {isa = PBXBuildFile; productRef = CCDCA5CE2FE86ED900BC8531 /* ECSKit */; };
+		CCDCA5D32FE86F2700BC8531 /* MathCore in Frameworks */ = {isa = PBXBuildFile; productRef = CCDCA5D22FE86F2700BC8531 /* MathCore */; };
+		CCDCA5D62FE86F5700BC8531 /* NetworkKit in Frameworks */ = {isa = PBXBuildFile; productRef = CCDCA5D52FE86F5700BC8531 /* NetworkKit */; };
+		CCDCA5D92FE86FA900BC8531 /* SharedModel in Frameworks */ = {isa = PBXBuildFile; productRef = CCDCA5D82FE86FA900BC8531 /* SharedModel */; };
+		CCDCA5DC2FE86FBE00BC8531 /* Utility in Frameworks */ = {isa = PBXBuildFile; productRef = CCDCA5DB2FE86FBE00BC8531 /* Utility */; };
+		CCDCA5DF2FE86FD200BC8531 /* CockpitModule in Frameworks */ = {isa = PBXBuildFile; productRef = CCDCA5DE2FE86FD200BC8531 /* CockpitModule */; };
+		CCDCA5E22FE86FE000BC8531 /* FlightMapModule in Frameworks */ = {isa = PBXBuildFile; productRef = CCDCA5E12FE86FE000BC8531 /* FlightMapModule */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		CCDCA5B92FE86DB300BC8531 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CCDCA59E2FE86DB100BC8531 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CCDCA5A52FE86DB100BC8531;
+			remoteInfo = SampleModularArchitecture;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		CCDCA5A62FE86DB100BC8531 /* SampleModularArchitecture.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SampleModularArchitecture.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CCDCA5AA2FE86DB100BC8531 /* RealityKitContent */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = RealityKitContent; sourceTree = "<group>"; };
+		CCDCA5B82FE86DB300BC8531 /* SampleModularArchitectureTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SampleModularArchitectureTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		CCDCA5BE2FE86DB300BC8531 /* Exceptions for "SampleModularArchitecture" folder in "SampleModularArchitecture" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = CCDCA5A52FE86DB100BC8531 /* SampleModularArchitecture */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		CCDCA5A82FE86DB100BC8531 /* SampleModularArchitecture */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				CCDCA5BE2FE86DB300BC8531 /* Exceptions for "SampleModularArchitecture" folder in "SampleModularArchitecture" target */,
+			);
+			path = SampleModularArchitecture;
+			sourceTree = "<group>";
+		};
+		CCDCA5BB2FE86DB300BC8531 /* SampleModularArchitectureTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SampleModularArchitectureTests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CCDCA5A32FE86DB100BC8531 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CCDCA5D62FE86F5700BC8531 /* NetworkKit in Frameworks */,
+				CCDCA5E22FE86FE000BC8531 /* FlightMapModule in Frameworks */,
+				CCDCA5AC2FE86DB100BC8531 /* RealityKitContent in Frameworks */,
+				CCDCA5CF2FE86ED900BC8531 /* ECSKit in Frameworks */,
+				CCDCA5DF2FE86FD200BC8531 /* CockpitModule in Frameworks */,
+				CCDCA5DC2FE86FBE00BC8531 /* Utility in Frameworks */,
+				CCDCA5D32FE86F2700BC8531 /* MathCore in Frameworks */,
+				CCDCA5C92FE86E7700BC8531 /* DesignSystem in Frameworks */,
+				CCDCA5CC2FE86EBD00BC8531 /* CoreNavigation in Frameworks */,
+				CCDCA5D92FE86FA900BC8531 /* SharedModel in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CCDCA5B52FE86DB300BC8531 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		CCDCA59D2FE86DB100BC8531 = {
+			isa = PBXGroup;
+			children = (
+				CCDCA5A82FE86DB100BC8531 /* SampleModularArchitecture */,
+				CCDCA5A92FE86DB100BC8531 /* Packages */,
+				CCDCA5BB2FE86DB300BC8531 /* SampleModularArchitectureTests */,
+				CCDCA5D02FE86F0A00BC8531 /* Frameworks */,
+				CCDCA5A72FE86DB100BC8531 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CCDCA5A72FE86DB100BC8531 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CCDCA5A62FE86DB100BC8531 /* SampleModularArchitecture.app */,
+				CCDCA5B82FE86DB300BC8531 /* SampleModularArchitectureTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CCDCA5A92FE86DB100BC8531 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				CCDCA5AA2FE86DB100BC8531 /* RealityKitContent */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		CCDCA5D02FE86F0A00BC8531 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CCDCA5A52FE86DB100BC8531 /* SampleModularArchitecture */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CCDCA5BF2FE86DB300BC8531 /* Build configuration list for PBXNativeTarget "SampleModularArchitecture" */;
+			buildPhases = (
+				CCDCA5A22FE86DB100BC8531 /* Sources */,
+				CCDCA5A32FE86DB100BC8531 /* Frameworks */,
+				CCDCA5A42FE86DB100BC8531 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				CCDCA5A82FE86DB100BC8531 /* SampleModularArchitecture */,
+			);
+			name = SampleModularArchitecture;
+			packageProductDependencies = (
+				CCDCA5AB2FE86DB100BC8531 /* RealityKitContent */,
+				CCDCA5C82FE86E7700BC8531 /* DesignSystem */,
+				CCDCA5CB2FE86EBD00BC8531 /* CoreNavigation */,
+				CCDCA5CE2FE86ED900BC8531 /* ECSKit */,
+				CCDCA5D22FE86F2700BC8531 /* MathCore */,
+				CCDCA5D52FE86F5700BC8531 /* NetworkKit */,
+				CCDCA5D82FE86FA900BC8531 /* SharedModel */,
+				CCDCA5DB2FE86FBE00BC8531 /* Utility */,
+				CCDCA5DE2FE86FD200BC8531 /* CockpitModule */,
+				CCDCA5E12FE86FE000BC8531 /* FlightMapModule */,
+			);
+			productName = SampleModularArchitecture;
+			productReference = CCDCA5A62FE86DB100BC8531 /* SampleModularArchitecture.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CCDCA5B72FE86DB300BC8531 /* SampleModularArchitectureTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CCDCA5C42FE86DB300BC8531 /* Build configuration list for PBXNativeTarget "SampleModularArchitectureTests" */;
+			buildPhases = (
+				CCDCA5B42FE86DB300BC8531 /* Sources */,
+				CCDCA5B52FE86DB300BC8531 /* Frameworks */,
+				CCDCA5B62FE86DB300BC8531 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CCDCA5BA2FE86DB300BC8531 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				CCDCA5BB2FE86DB300BC8531 /* SampleModularArchitectureTests */,
+			);
+			name = SampleModularArchitectureTests;
+			packageProductDependencies = (
+			);
+			productName = SampleModularArchitectureTests;
+			productReference = CCDCA5B82FE86DB300BC8531 /* SampleModularArchitectureTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CCDCA59E2FE86DB100BC8531 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2610;
+				LastUpgradeCheck = 2610;
+				TargetAttributes = {
+					CCDCA5A52FE86DB100BC8531 = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
+					CCDCA5B72FE86DB300BC8531 = {
+						CreatedOnToolsVersion = 26.1.1;
+						TestTargetID = CCDCA5A52FE86DB100BC8531;
+					};
+				};
+			};
+			buildConfigurationList = CCDCA5A12FE86DB100BC8531 /* Build configuration list for PBXProject "SampleModularArchitecture" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CCDCA59D2FE86DB100BC8531;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				CCDCA5C72FE86E7700BC8531 /* XCLocalSwiftPackageReference "Packages/Components/DesignSystem" */,
+				CCDCA5CA2FE86EBD00BC8531 /* XCLocalSwiftPackageReference "Packages/Core/CoreNavigation" */,
+				CCDCA5CD2FE86ED900BC8531 /* XCLocalSwiftPackageReference "Packages/Core/ECSKit" */,
+				CCDCA5D12FE86F2700BC8531 /* XCLocalSwiftPackageReference "Packages/Core/MathCore" */,
+				CCDCA5D42FE86F5700BC8531 /* XCLocalSwiftPackageReference "Packages/Core/NetworkKit" */,
+				CCDCA5D72FE86FA900BC8531 /* XCLocalSwiftPackageReference "Packages/Core/SharedModel" */,
+				CCDCA5DA2FE86FBE00BC8531 /* XCLocalSwiftPackageReference "Packages/Core/Utility" */,
+				CCDCA5DD2FE86FD200BC8531 /* XCLocalSwiftPackageReference "Packages/Features/CockpitModule" */,
+				CCDCA5E02FE86FE000BC8531 /* XCLocalSwiftPackageReference "Packages/Features/FlightMapModule" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = CCDCA5A72FE86DB100BC8531 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CCDCA5A52FE86DB100BC8531 /* SampleModularArchitecture */,
+				CCDCA5B72FE86DB300BC8531 /* SampleModularArchitectureTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CCDCA5A42FE86DB100BC8531 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CCDCA5B62FE86DB300BC8531 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CCDCA5A22FE86DB100BC8531 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CCDCA5B42FE86DB300BC8531 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		CCDCA5BA2FE86DB300BC8531 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CCDCA5A52FE86DB100BC8531 /* SampleModularArchitecture */;
+			targetProxy = CCDCA5B92FE86DB300BC8531 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		CCDCA5C02FE86DB300BC8531 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MNPQBHRKTX;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "$(TARGET_NAME)/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.SampleModularArchitecture;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 7;
+			};
+			name = Debug;
+		};
+		CCDCA5C12FE86DB300BC8531 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MNPQBHRKTX;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "$(TARGET_NAME)/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.SampleModularArchitecture;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 7;
+			};
+			name = Release;
+		};
+		CCDCA5C22FE86DB300BC8531 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = MNPQBHRKTX;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = xros;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				XROS_DEPLOYMENT_TARGET = 26.1;
+			};
+			name = Debug;
+		};
+		CCDCA5C32FE86DB300BC8531 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = MNPQBHRKTX;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = xros;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+				XROS_DEPLOYMENT_TARGET = 26.1;
+			};
+			name = Release;
+		};
+		CCDCA5C52FE86DB300BC8531 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MNPQBHRKTX;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.SampleModularArchitectureTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 7;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SampleModularArchitecture.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SampleModularArchitecture";
+				XROS_DEPLOYMENT_TARGET = 26.1;
+			};
+			name = Debug;
+		};
+		CCDCA5C62FE86DB300BC8531 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MNPQBHRKTX;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.SampleModularArchitectureTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 7;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SampleModularArchitecture.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SampleModularArchitecture";
+				XROS_DEPLOYMENT_TARGET = 26.1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CCDCA5A12FE86DB100BC8531 /* Build configuration list for PBXProject "SampleModularArchitecture" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CCDCA5C22FE86DB300BC8531 /* Debug */,
+				CCDCA5C32FE86DB300BC8531 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CCDCA5BF2FE86DB300BC8531 /* Build configuration list for PBXNativeTarget "SampleModularArchitecture" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CCDCA5C02FE86DB300BC8531 /* Debug */,
+				CCDCA5C12FE86DB300BC8531 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CCDCA5C42FE86DB300BC8531 /* Build configuration list for PBXNativeTarget "SampleModularArchitectureTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CCDCA5C52FE86DB300BC8531 /* Debug */,
+				CCDCA5C62FE86DB300BC8531 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		CCDCA5C72FE86E7700BC8531 /* XCLocalSwiftPackageReference "Packages/Components/DesignSystem" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Components/DesignSystem;
+		};
+		CCDCA5CA2FE86EBD00BC8531 /* XCLocalSwiftPackageReference "Packages/Core/CoreNavigation" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Core/CoreNavigation;
+		};
+		CCDCA5CD2FE86ED900BC8531 /* XCLocalSwiftPackageReference "Packages/Core/ECSKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Core/ECSKit;
+		};
+		CCDCA5D12FE86F2700BC8531 /* XCLocalSwiftPackageReference "Packages/Core/MathCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Core/MathCore;
+		};
+		CCDCA5D42FE86F5700BC8531 /* XCLocalSwiftPackageReference "Packages/Core/NetworkKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Core/NetworkKit;
+		};
+		CCDCA5D72FE86FA900BC8531 /* XCLocalSwiftPackageReference "Packages/Core/SharedModel" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Core/SharedModel;
+		};
+		CCDCA5DA2FE86FBE00BC8531 /* XCLocalSwiftPackageReference "Packages/Core/Utility" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Core/Utility;
+		};
+		CCDCA5DD2FE86FD200BC8531 /* XCLocalSwiftPackageReference "Packages/Features/CockpitModule" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Features/CockpitModule;
+		};
+		CCDCA5E02FE86FE000BC8531 /* XCLocalSwiftPackageReference "Packages/Features/FlightMapModule" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Features/FlightMapModule;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		CCDCA5AB2FE86DB100BC8531 /* RealityKitContent */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RealityKitContent;
+		};
+		CCDCA5C82FE86E7700BC8531 /* DesignSystem */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DesignSystem;
+		};
+		CCDCA5CB2FE86EBD00BC8531 /* CoreNavigation */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = CoreNavigation;
+		};
+		CCDCA5CE2FE86ED900BC8531 /* ECSKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ECSKit;
+		};
+		CCDCA5D22FE86F2700BC8531 /* MathCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = MathCore;
+		};
+		CCDCA5D52FE86F5700BC8531 /* NetworkKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = NetworkKit;
+		};
+		CCDCA5D82FE86FA900BC8531 /* SharedModel */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SharedModel;
+		};
+		CCDCA5DB2FE86FBE00BC8531 /* Utility */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Utility;
+		};
+		CCDCA5DE2FE86FD200BC8531 /* CockpitModule */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = CockpitModule;
+		};
+		CCDCA5E12FE86FE000BC8531 /* FlightMapModule */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FlightMapModule;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = CCDCA59E2FE86DB100BC8531 /* Project object */;
+}
